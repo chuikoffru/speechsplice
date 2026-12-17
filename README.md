@@ -6,6 +6,22 @@ Shorten a drawn-out vowel without deleting the word. SpeechSplice looks for stab
 
 ## Listen
 
+Two excerpts from real Russian programming lessons. Each video plays the original first, then the edited audio at the same speed. Orange marks removed audio. These are selected SpeechSplice edits, reviewed against the transcript.
+
+### Hesitations · 13.22 s → 11.81 s
+
+Three isolated fillers removed and one sustained sound shortened. The edited version starts at **0:15**.
+
+https://github.com/user-attachments/assets/d2613c45-13d3-44df-b1df-1856e7c2e9d1
+
+### Sustained vowels · 14.91 s → 13.94 s
+
+Eight vowel edits in a spoken SQLite instruction. The edited version starts at **0:16**.
+
+https://github.com/user-attachments/assets/413bc74b-9b68-43e9-9105-cda3c31c19fa
+
+### Synthetic test clips
+
 ![Two waveform comparisons on a common time scale. Rust marks cuts, turquoise shows the result.](examples/edits.svg)
 
 | Synthetic Russian audio | Original WAV | Edited WAV | What changed |
