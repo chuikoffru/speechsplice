@@ -1,0 +1,17 @@
+{
+  "rate": 16000,
+  "frames": 35612,
+  "removed": 7890,
+  "edits": [
+    {
+      "kind": "stretch",
+      "start": 12640,
+      "end": 20530,
+      "fade": 480,
+      "seconds": [
+        0.79,
+        1.28312
+      ]
+    }
+  ]
+}

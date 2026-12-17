@@ -1,0 +1,27 @@
+{
+  "rate": 16000,
+  "frames": 60355,
+  "removed": 21888,
+  "edits": [
+    {
+      "kind": "filler",
+      "start": 12000,
+      "end": 21600,
+      "fade": 160,
+      "seconds": [
+        0.75,
+        1.35
+      ]
+    },
+    {
+      "kind": "pause",
+      "start": 38656,
+      "end": 50944,
+      "fade": 160,
+      "seconds": [
+        2.416,
+        3.184
+      ]
+    }
+  ]
+}
