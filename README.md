@@ -6,6 +6,8 @@ Shorten a drawn-out vowel without deleting the word. SpeechSplice looks for stab
 
 ## Listen
 
+**Turn on sound in the player** — GitHub may start muted.
+
 Two excerpts from real Russian programming lessons. Each video plays the original first, then the edited audio at the same speed. Orange marks removed audio. These are selected SpeechSplice edits, reviewed against the transcript.
 
 ### Hesitations · 13.22 s → 11.81 s
